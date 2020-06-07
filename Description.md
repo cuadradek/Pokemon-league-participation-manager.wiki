@@ -1,5 +1,5 @@
 ## Action points 
-Trainers uses action points to:
+Trainers use action points to:
 * train a pokemon (increasing his level - 1 level costs 1 action point)
 * catch a free pokemon (1 action point)
 * challange a gym (1 action point)
